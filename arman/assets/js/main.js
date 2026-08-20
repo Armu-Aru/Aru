@@ -312,8 +312,39 @@ function initGalleryLightbox() {
   }
 }
 
+function ensureGermanLanguageFlag() {
+  var languageDropdown = document.querySelector('.ct-language .ct-language-dropdown');
+  if (!languageDropdown) {
+    return;
+  }
+
+  if (languageDropdown.querySelector('.lang-select[data-lang="de"]')) {
+    return;
+  }
+
+  var languageItem = document.createElement('li');
+  var languageLink = document.createElement('a');
+  var languageImage = document.createElement('img');
+
+  languageLink.href = '#';
+  languageLink.className = 'lang-select';
+  languageLink.setAttribute('data-lang', 'de');
+
+  languageImage.src = 'https://cdn.countryflags.com/thumbs/germany/flag-400.png';
+  languageImage.title = 'German';
+  languageImage.alt = 'German';
+
+  languageLink.appendChild(languageImage);
+  languageItem.appendChild(languageLink);
+  languageDropdown.appendChild(languageItem);
+}
+
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initGalleryLightbox);
+  document.addEventListener('DOMContentLoaded', function() {
+    initGalleryLightbox();
+    ensureGermanLanguageFlag();
+  });
 } else {
   initGalleryLightbox();
+  ensureGermanLanguageFlag();
 }
