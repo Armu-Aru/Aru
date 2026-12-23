@@ -89,6 +89,14 @@ html[data-theme=dark] .site-header .ct-language-dropdown {
   background-color: #1a1a1a;
 }
 
+.site-header .ct-language-dropdown img {
+  display: inline-block;
+  width: 24px;
+  height: 16px;
+  object-fit: cover;
+  vertical-align: middle;
+}
+
 html[data-theme=dark] .site-header .ct-language-selected,
 html[data-theme=dark] .site-header .ct-language-dropdown li:hover {
   background-color: #2a2a2a !important;

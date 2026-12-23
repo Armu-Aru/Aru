@@ -1,0 +1,18 @@
+- lang: en
+  img: /Aru/assets/flags/us.svg
+  text: English
+- lang: fr
+  img: /Aru/assets/flags/fr.svg
+  text: French
+- lang: zh-CN
+  img: /Aru/assets/flags/cn.svg
+  text: Chinese (Simplified)
+- lang: ja
+  img: /Aru/assets/flags/jp.svg
+  text: Japanese
+- lang: ko
+  img: /Aru/assets/flags/kr.svg
+  text: Korean
+- lang: ru
+  img: /Aru/assets/flags/ru.svg
+  text: Russian

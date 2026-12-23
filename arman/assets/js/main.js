@@ -312,43 +312,10 @@ function initGalleryLightbox() {
   }
 }
 
-function ensureGermanLanguageFlag() {
-  var languageDropdown = document.querySelector('.ct-language .ct-language-dropdown');
-  if (!languageDropdown) {
-    return;
-  }
-
-  if (languageDropdown.querySelector('.lang-select[data-lang="de"]')) {
-    return;
-  }
-
-  var languageItem = document.createElement('li');
-  var languageLink = document.createElement('a');
-  var languageImage = document.createElement('img');
-
-  languageLink.href = '#';
-  languageLink.className = 'lang-select';
-  languageLink.setAttribute('data-lang', 'de');
-
-  // Keep the flag independent of third party image hosts. The encoded SVG is
-  // the German tricolour (black, red, gold) and works on every site page.
-  languageImage.src = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 5 3%22%3E%3Cpath fill=%22%23000%22 d=%22M0 0h5v1H0z%22/%3E%3Cpath fill=%22%23d00%22 d=%22M0 1h5v1H0z%22/%3E%3Cpath fill=%22%23ffce00%22 d=%22M0 2h5v1H0z%22/%3E%3C/svg%3E';
-  languageImage.title = 'German';
-  languageImage.alt = 'German';
-  languageImage.width = 20;
-  languageImage.height = 12;
-
-  languageLink.appendChild(languageImage);
-  languageItem.appendChild(languageLink);
-  languageDropdown.appendChild(languageItem);
-}
-
 if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', function() {
     initGalleryLightbox();
-    ensureGermanLanguageFlag();
   });
 } else {
   initGalleryLightbox();
-  ensureGermanLanguageFlag();
 }
