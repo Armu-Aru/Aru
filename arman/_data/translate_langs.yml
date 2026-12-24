@@ -1,6 +1,9 @@
 - lang: en
   img: /Aru/assets/flags/us.svg
   text: English
+- lang: de
+  img: /Aru/assets/flags/de.svg
+  text: German
 - lang: fr
   img: /Aru/assets/flags/fr.svg
   text: French
