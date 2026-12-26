@@ -1,0 +1,84 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+\documentclass[11pt, a4paper]{awesome-cv}
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+\definecolor{awesome}{HTML}{0046AB}
+\definecolor{myblue}{HTML}{0046AB}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\newlist{compactitem}{itemize}{1}
+\setlist[compactitem]{label=\textbullet,nosep,leftmargin=1.5em,topsep=0pt,parsep=0pt,partopsep=0pt}
+\renewcommand*{\lettertextstyle}{\fontsize{10pt}{1.2em}\bodyfontlight\upshape\color{graytext}}
+\renewcommand{\lettersection}[1]{%
+  \par\addvspace{1.5ex}%
+  \phantomsection{}%
+  \lettersectionstyle{#1}%
+  \color{gray}\vhrulefill{0.9pt}%
+  \par\nobreak\addvspace{0.2ex}%
+}
+
+\name{Arman Singh}{Jaryal}
+\address{Khani, Bharmour, Himachal Pradesh 176309}
+\mobile{(+91) 8219394988}
+\email{armansingh.jaryal@niser.ac.in}
+\homepage{armu-aru.github.io/Aru/}
+\linkedin{arman-jaryal-a3a11a24b}
+\quote{\color{myblue}\textit{``To grow, you must go astray.''}}
+
+\begin{document}
+\makecvheader[R]
+\makecvfooter{\today}{Arman Singh Jaryal}{}
+
+\begin{cvletter}
+\lettersection{Education}
+\begin{compactitem}
+  \item \textbf{2022--2027}\\
+        Integrated MSc, National Institute of Science Education and Research (NISER), Bhubaneswar
+  \item \textbf{2019--2022}\\
+        Schooling, Govt. Sr. Secondary School Khani, Bharmour, Himachal Pradesh
+\end{compactitem}
+
+\lettersection{Internships and Projects}
+\begin{compactitem}
+  \item \textbf{Aug 2025--Present}\\
+        \textit{MSc Thesis, National Institute of Science Education and Research}\\
+        \href{https://armu-aru.github.io/Aru/reports/MSc_Thesis_sem8.pdf}{Understanding the Species Richness of Ensiferan Community via Temporal-Spectral Feature Extraction, Passive Acoustic Monitoring, and Machine Learning Algorithms.}\\
+        Supervisor: Dr. Rittik Deb (NISER), in collaboration with Dr. Subhankar Mishra (NISER)
+  \item \textbf{May--July 2025}\\
+        Summer Project, Indian Institute of Science, Bangalore, Prof. Rohini Balakrishnan\\
+        \href{https://armu-aru.github.io/Aru/reports/2025_project.pdf}{Testing Algorithms for Acoustic Species Identification and Using Manual Sonotype for Annotations.}
+  \item \textbf{June--July 2024}\\
+        Summer Project, Indian Institute of Technology, Mandi, Dr. Sumit Murab\\
+        \href{https://armu-aru.github.io/Aru/reports/Synthesis\%20and\%20Characterization\%20of\%20Ultralong.pdf}{Synthesis and Characterization of Ultralong Hydroxyapatite Nanowire for Enhanced Osteochondral Regeneration.}
+  \item \textbf{June--July 2023}\\
+        Summer Project, Indian Institute of Technology, Mandi, Dr. Sumit Murab\\
+        \href{https://armu-aru.github.io/Aru/reports/Design\%20of\%203D\%20printed\%20Scaffolds\%20summer\%20internship.pdf}{Design of 3D printed Orthopedic scaffolds.}
+\end{compactitem}
+
+\lettersection{Workshops and Conferences}
+\begin{compactitem}
+  \item \textbf{December 2026}\\
+        14th ACM India International Conference on Data Science (CODS 2026), DAU, Gandhinagar\\
+        Young Researchers' Symposium: \href{https://armu-aru.github.io/Aru/blog/cods-2026/}{Multi-Species Cricket Classification, Detection and Source Separation Under Realistic Field Conditions Using Pretrained Bioacoustic Model.}
+  \item \textbf{December 20--22, 2026}\\
+        7th Meeting of the Indian Society of Evolutionary Biologists (ISEB7), BITS Pilani, K K Birla Goa Campus\\
+        MSc thesis research: \href{https://armu-aru.github.io/Aru/assets/iseb7-poster.pdf}{Investigating the Effectiveness of Novel Machine Learning Algorithms in Passive Acoustic Monitoring (PAM) \& Species Diversity Estimation in Ensiferan Community.}
+  \item \textbf{October 2025}\\
+        \href{https://sites.google.com/iiserbpr.ac.in/iseb6/home}{Conference, IISER Berhampur, ISEB6 2025 (Indian Society of Evolutionary Biologists)}
+\end{compactitem}
+
+\lettersection{Achievements \& Awards}
+\begin{compactitem}
+  \item \textbf{2022--2027} Department of Atomic Energy (DAE) DISHA Fellow
+\end{compactitem}
+
+\lettersection{Technical Skills}
+\textbf{Coding:} Python, HTML, R.\\
+\textbf{Typography:} \LaTeX.\\
+\textbf{Software:} Microsoft Office, Adobe Photoshop, VN, DaVinci Resolve, Audacity, ImageJ, RavenPro, OriginPro.
+
+\lettersection{Research Interests}
+Bioacoustics, machine learning, life history traits, evolution, fieldwork, and conservation biology.
+\end{cvletter}
+\end{document}
