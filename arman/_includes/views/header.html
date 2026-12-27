@@ -58,6 +58,11 @@
   </div>
 </header>
 
+{%- if site.goatcounter_code and site.goatcounter_code != "" -%}
+<script data-goatcounter="https://{{ site.goatcounter_code | escape }}.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+{%- endif -%}
+
 <script>
   function initHeader() {
     var lastScrollY = getScrollPos().y;

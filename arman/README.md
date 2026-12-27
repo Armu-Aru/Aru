@@ -71,6 +71,16 @@ Create `.md` or `.html` files in the root directory or subdirectories
 
 This site can be deployed to GitHub Pages by pushing to a GitHub repository.
 
+## Private visit analytics
+
+The site is static, so it needs an analytics service to keep a shared count across visitors. To enable a private dashboard:
+
+1. Create a GoatCounter site at [goatcounter.com](https://www.goatcounter.com/) and choose a site code.
+2. Put that code in `_config.yml` as `goatcounter_code` (the short code only, not the full URL).
+3. Deploy the site and sign in to your GoatCounter dashboard to see totals and visitor trends.
+
+The dashboard is account-protected and is not linked from this site. The integration records page views and ordinary aggregate traffic details; it does not identify visitors by name. Leave `goatcounter_code` blank to keep tracking off. Counts begin after deployment and cannot include visits from before it was enabled.
+
 ## Theme
 
 Built with [Jekyll Theme Yat](https://github.com/jeffreytse/jekyll-theme-yat)

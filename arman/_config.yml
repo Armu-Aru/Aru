@@ -10,6 +10,10 @@ baseurl: "/Aru"
 url: "https://armu-aru.github.io"
 favicon: "/Aru/flavicon.png"
 
+# Optional private analytics. Set this to your GoatCounter site code after setup.
+# Leave blank to disable analytics.
+goatcounter_code: "aru"
+
 locale: de_DE
 yat:
   date_format: "%b %d, %Y"
