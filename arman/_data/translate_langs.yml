@@ -4,6 +4,9 @@
 - lang: de
   img: /Aru/assets/flags/de.svg
   text: German
+- lang: hi
+  img: /Aru/assets/flags/india.png
+  text: Hindi
 - lang: fr
   img: /Aru/assets/flags/fr.svg
   text: French
