@@ -1,6 +1,7 @@
-﻿---
-layout: about
+---
+layout: default
 title: About
+permalink: /about.html
 ---
 
 <div class="about-container">

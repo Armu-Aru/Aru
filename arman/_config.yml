@@ -29,7 +29,7 @@ brand_color: "#6495ed"
 
 header_pages:
   - index.html
-  - about.html
+  - about.md
   - gallery.md
   - blog.md
   - portfolio.md
