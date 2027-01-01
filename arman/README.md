@@ -1,90 +1,38 @@
-# Arman Singh Jaryal - Personal Website
+# Arman Singh Jaryal’s Website
 
-This is a personal website/portfolio built with Jekyll and the Yat theme, showcasing my research, projects, and professional information.
+This repository contains the Jekyll source for Arman’s personal website and portfolio. It uses the [Jekyll Theme Yat](https://github.com/jeffreytse/jekyll-theme-yat) and is published with GitHub Pages.
 
-## Structure
+## Project structure
 
+- `_config.yml` — site settings, navigation, and deployment base URL
+- `_data/translate_langs.yml` — languages shown in the Google Translate menu
+- `_includes/` — shared page components, including the language selector
+- `assets/` — styles, scripts, images, flags, and downloadable documents
+- `blog/` and `blog.md` — blog posts and index
+- `gallery/` and `gallery.md` — photo galleries
+- `reports/` — reports and publications
+- `code-map.html` — interactive map of project files and their links
+- Root HTML and Markdown files — site pages
+
+## Run locally
+
+Requirements: Ruby, Bundler, and the dependencies in `Gemfile`.
+
+```sh
+bundle install
+bundle exec jekyll serve
 ```
-arman/
-├── _config.yml          # Site configuration
-├── _layouts/            # Page layouts
-├── _includes/           # Reusable components
-├── _posts/              # Blog posts
-├── _sass/               # SCSS stylesheets
-├── assets/              # Images and CSS
-├── index.html           # Home page
-├── about.html           # About page
-└── README.md            # This file
-```
 
-## Features
+Open `http://localhost:4000/Aru/`. The `/Aru` path comes from the configured GitHub Pages base URL.
 
-- Responsive design with modern flat style
-- Dark/Light mode support (via Yat theme)
-- Blog-ready structure
-- SEO optimized
-- RSS feed support
+## Languages
 
-## Getting Started
+The header language menu is configured in `_data/translate_langs.yml`. It uses Google Translate for page translation; Hindi is listed with the Indian flag in `assets/flags/india.png`.
 
-### Prerequisites
-- Ruby (2.6 or higher)
-- Jekyll (4.3 or higher)
-- Bundler
+## Analytics
 
-### Installation
-
-1. Navigate to this directory:
-   ```bash
-   cd c:\Users\arman\OneDrive\Desktop\Website\arman
-   ```
-
-2. Install dependencies:
-   ```bash
-   bundle install
-   ```
-
-3. Run the development server:
-   ```bash
-   bundle exec jekyll serve
-   ```
-
-4. Visit `http://localhost:4000` in your browser
-
-## Customization
-
-Edit `_config.yml` to customize:
-- Site title and description
-- Author information
-- Social media links
-- Other site settings
-
-## Adding Content
-
-### New Blog Posts
-Create files in `_posts/` with the format: `YYYY-MM-DD-title.md`
-
-### New Pages
-Create `.md` or `.html` files in the root directory or subdirectories
+The optional GoatCounter integration is configured with `goatcounter_code` in `_config.yml`. Set it to an empty string to disable tracking.
 
 ## Deployment
 
-This site can be deployed to GitHub Pages by pushing to a GitHub repository.
-
-## Private visit analytics
-
-The site is static, so it needs an analytics service to keep a shared count across visitors. To enable a private dashboard:
-
-1. Create a GoatCounter site at [goatcounter.com](https://www.goatcounter.com/) and choose a site code.
-2. Put that code in `_config.yml` as `goatcounter_code` (the short code only, not the full URL).
-3. Deploy the site and sign in to your GoatCounter dashboard to see totals and visitor trends.
-
-The dashboard is account-protected and is not linked from this site. The integration records page views and ordinary aggregate traffic details; it does not identify visitors by name. Leave `goatcounter_code` blank to keep tracking off. Counts begin after deployment and cannot include visits from before it was enabled.
-
-## Theme
-
-Built with [Jekyll Theme Yat](https://github.com/jeffreytse/jekyll-theme-yat)
-
-## License
-
-See LICENSE file for details
+Push changes to the `main` branch to publish through the repository’s GitHub Pages setup.
